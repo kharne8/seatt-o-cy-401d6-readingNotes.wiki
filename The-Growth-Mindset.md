@@ -8,4 +8,11 @@
 * Assess [your biases](https://codefellows.github.io/common_curriculum/career_coaching/301/bias-assessment.html). If you have done it in the past, now you can identify the areas you have grown in recently.
 ---
 
+## Personal Thoughts
+
+* 
+
+---
 ## Things I want to know more about
+
+* I want to learn more about how to network better to be able to have a better insight of the industry.
