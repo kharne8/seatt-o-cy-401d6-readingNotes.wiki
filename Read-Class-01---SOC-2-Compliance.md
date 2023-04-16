@@ -6,6 +6,7 @@
 
 2. What are the five SOC 2 Trust Principles?
 - The five SOC 2 trust principles are:
+>>
   - Security
   - Availability
   - Processing integrity
