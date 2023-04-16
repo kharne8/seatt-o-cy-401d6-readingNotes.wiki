@@ -10,7 +10,7 @@
 
 ## Personal Thoughts
 
-* 
+* I believe practice is essential for mastering any skill or task. Through consistency, we can improve our abilities and achieve our goals. Along with that growth mindset is also important because it allows us to approach challenges as opportunities to learn from our mistakes and develop weaknesses. I understand Grit as perseverance and passion to pursue our goals despite obstacles or setbacks. It pushes us to get through hard times and achieve our goals. Emotional intelligence is something that I need to develop more to have the ability to understand my emotions and the emotions of others and to develop better teamwork, and leadership skills. 
 
 ---
 ## Things I want to know more about
