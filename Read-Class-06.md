@@ -5,9 +5,9 @@
  - To preserve the three elements of the CIA triad (confidentiality, integrity, and availability) for a company’s file server, you could take the following measures:
    *Confidentiality: Ensure that access to sensitive information is restricted to authorized personnel only by implementing access controls and encrypting sensitive data.
 
-   *Integrity: Use hashing algorithms to verify the integrity of the data stored on the server, and implement backup and recovery procedures to ensure data can be restored in case of corruption or loss.
+   * Integrity: Use hashing algorithms to verify the integrity of the data stored on the server, and implement backup and recovery procedures to ensure data can be restored in case of corruption or loss.
 
-   *Availability: Ensure that the file server is always available to authorized users by implementing redundancy and failover mechanisms, and regularly monitoring the server’s performance and capacity.
+   * Availability: Ensure that the file server is always available to authorized users by implementing redundancy and failover mechanisms, and regularly monitoring the server’s performance and capacity.
 
 2. Explain how hashing verifies data integrity using non-technical terms.
 - Hashing is a way to verify that data hasn't been changed or corrupted during transmission or storage. Imagine you want to send a package to a friend, and you want to make sure the package hasn't been tampered with during transit. You could put a seal on the package with a unique mark that only you and your friend know. When your friend receives the package, they can check the mark to see if it matches the one you sent. If it matches, your friend can be confident that the package hasn't been opened or altered. Similarly, when data is hashed, a unique digital signature is generated that can be used to check if the data has been tampered with.
