@@ -3,7 +3,7 @@
 
 1. You have been made responsible for the company’s file server. How would you preserve the three elements of the CIA triad?
  - To preserve the three elements of the CIA triad (confidentiality, integrity, and availability) for a company’s file server, you could take the following measures:
-   *Confidentiality: Ensure that access to sensitive information is restricted to authorized personnel only by implementing access controls and encrypting sensitive data.
+   * Confidentiality: Ensure that access to sensitive information is restricted to authorized personnel only by implementing access controls and encrypting sensitive data.
 
    * Integrity: Use hashing algorithms to verify the integrity of the data stored on the server, and implement backup and recovery procedures to ensure data can be restored in case of corruption or loss.
 
