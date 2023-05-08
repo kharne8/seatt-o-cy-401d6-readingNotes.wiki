@@ -13,8 +13,8 @@ aws iam get-user –-user-name keytest
 - The misconfiguration of AWS components that allowed the attacker to access sensitive data was the misconfigured web application firewall that did not have the proper access control list rules to prevent the attacker from accessing the data. Also, the misconfigured S3 bucket permissions allowed the attacker to access the data without proper authentication.
 
 3. What are two of the AWS Governance practices that could have prevented such an attack?
-- Two of the AWS Governance practices that could have prevented such an attack are:
+- Two of the AWS Governance practices that could have prevented the attack are:
 
-* Regular security audits and vulnerability assessments to identify and address misconfigurations, vulnerabilities, and weaknesses in the infrastructure and applications.
+a. Regular security audits and vulnerability assessments to identify and address misconfigurations, vulnerabilities, and weaknesses in the infrastructure and applications.
 
-* Proper access control policies and least privilege principles to limit access to sensitive data and resources only to authorized users and applications. This includes using AWS Identity and Access Management (IAM) roles, policies, and groups to manage access and permissions, as well as enforcing multi-factor authentication (MFA) for privileged accounts.
+b. Proper access control policies and least privilege principles to limit access to sensitive data and resources only to authorized users and applications. This includes using AWS Identity and Access Management (IAM) roles, policies, and groups to manage access and permissions, as well as enforcing multi-factor authentication (MFA) for privileged accounts.
