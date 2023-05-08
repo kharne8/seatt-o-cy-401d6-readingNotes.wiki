@@ -4,9 +4,9 @@
 1. What were the three commands used for the attack?
 - According to the pdf, the three commands used for the attack were:
 ``` 
-aws s3 ls s3://<bucketname> --no-sign-request
-aws s3 cp s3://<bucketname>/<filename> <localfile> --no-sign-request
-aws iam get-user –-user-name keytest
+http://169.254.169.254/iam/security-credentials
+http://169.254.169.254/iam/security-credentials/*****-WAF-Role
+AWS S3 list (aws s3 ls) and Sync (aws s3 sync s3://somebucket)
 ```
 
 2. What misconfiguration of AWS components allowed the attacker to access sensitive data?
