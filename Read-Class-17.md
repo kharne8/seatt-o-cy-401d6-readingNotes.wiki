@@ -17,4 +17,4 @@
 3. Describe the differences between a VPC and a VPN to someone you know from your previous job.
 - A VPC is like having your own secret room inside a big public building. It lets you make your own computer network with different parts that are not shared with others. This means you can control who gets in and out, and keep your data safe.
 
-A VPN is like a secret tunnel that lets two people talk to each other securely over the internet, without anyone else listening in. It's useful for people who work in different places but need to share information without anyone else seeing it.
+  A VPN is like a secret tunnel that lets two people talk to each other securely over the internet, without anyone else listening in. It's useful for people who work in different places but need to share information without anyone else seeing it.
