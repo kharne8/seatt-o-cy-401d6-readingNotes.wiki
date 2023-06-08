@@ -14,5 +14,4 @@
 - ZAP (Zed Attack Proxy) offers two spiders for web application scanning: the traditional spider and the AJAX spider. The traditional spider explores and maps the application's structure, while the AJAX spider is designed to handle web applications that heavily rely on JavaScript and asynchronous requests.
 
 4. What situations are they best suited for?
-- 
-The traditional spider in ZAP is best suited for scanning and mapping the structure of standard web applications without complex JavaScript interactions. On the other hand, the AJAX spider is more suitable for thoroughly testing web applications that heavily rely on AJAX, JavaScript, and asynchronous requests for dynamic content rendering.
+- The traditional spider in ZAP is best suited for scanning and mapping the structure of standard web applications without complex JavaScript interactions. On the other hand, the AJAX spider is more suitable for thoroughly testing web applications that heavily rely on AJAX, JavaScript, and asynchronous requests for dynamic content rendering.
