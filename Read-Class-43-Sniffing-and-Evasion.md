@@ -8,7 +8,7 @@
 - The two types of sniffing attacks are:
 
 
-  *  Passive Sniffing:
+  1. Passive Sniffing:
     > Pros: Passive sniffing is more discreet as it involves silently observing network traffic without actively participating or sending any additional packets. It can be harder to detect compared to active sniffing.
     > Cons: Passive sniffing is limited in terms of the information it can gather. It can only capture data that is transmitted without encryption, and it cannot manipulate or inject packets into the network.
 
